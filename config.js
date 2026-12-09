@@ -35,6 +35,13 @@ window.ICONS_CONFIG = {
             label: 'Commercial Table',
             price: 250,
             palette: { light: '#93c5fd', base: '#3b82f6', dark: '#1d4ed8' }
+        },
+        /* STANDS vendibles (ST-1, ST-2...). 1.188 € IVA incl. = 1.080 € neto (9 m² × 120 €/m²) + 10 % IVA. Confirmado por Carlos el 09/12/2026 */
+        stand: {
+            label: 'Stand',
+            price: 1188,
+            noTable: true,
+            palette: { light: '#5eead4', base: '#14b8a6', dark: '#0f766e' }
         }
     },
 
@@ -73,6 +80,10 @@ window.ICONS_CONFIG = {
     stands: {
         imageW: 7499, imageH: 5675,
         freeRadius: 14,
+        /* VENTA DE STANDS · los que empiezan por «prefix» se pintan clicables en el mapa.
+           En la hoja (columna C) van con el pabellón delante: H1-ST-1, H1-ST-2...
+           porque la hoja es la misma para los dos pabellones. size/note salen en la ficha. */
+        sale: { prefix: 'ST-', sheetPrefix: 'H1-', size: '3 × 3 m', note: '' },
         list: [
             { id:'S01', group:'Stands · fila superior', x:1947, y:841, w:354, h:337, r:27 },
             { id:'S02', group:'Stands · fila superior', x:2314, y:841, w:355, h:337, r:27 },
@@ -101,24 +112,24 @@ window.ICONS_CONFIG = {
             { id:'S25', group:'Stands · zona central', x:4952, y:3341, w:232, h:381, r:27 },
             { id:'S26', group:'Stands · zona central', x:5381, y:3341, w:232, h:381, r:27 },
             { id:'S27', group:'Stands · zona central', x:5859, y:3340, w:764, h:232, r:27 },
-            { id:'S28', group:'Stands · pasillo inferior', x:1491, y:4034, w:154, h:146, r:17 },
-            { id:'S29', group:'Stands · pasillo inferior', x:1656, y:4034, w:154, h:146, r:17 },
-            { id:'S30', group:'Stands · pasillo inferior', x:1821, y:4034, w:154, h:146, r:17 },
-            { id:'S31', group:'Stands · pasillo inferior', x:1986, y:4034, w:154, h:146, r:17 },
-            { id:'S32', group:'Stands · pasillo inferior', x:2151, y:4034, w:154, h:146, r:17 },
-            { id:'S33', group:'Stands · pasillo inferior', x:2316, y:4034, w:154, h:145, r:17 },
-            { id:'S34', group:'Stands · pasillo inferior', x:2891, y:4034, w:153, h:146, r:17 },
-            { id:'S35', group:'Stands · pasillo inferior', x:3056, y:4034, w:153, h:146, r:17 },
-            { id:'S36', group:'Stands · pasillo inferior', x:3221, y:4034, w:153, h:146, r:17 },
-            { id:'S37', group:'Stands · pasillo inferior', x:3386, y:4034, w:153, h:145, r:17 },
-            { id:'S38', group:'Stands · pasillo inferior', x:3551, y:4034, w:153, h:145, r:17 },
-            { id:'S39', group:'Stands · pasillo inferior', x:3716, y:4034, w:153, h:146, r:17 },
-            { id:'S40', group:'Stands · pasillo inferior', x:4092, y:4034, w:153, h:145, r:17 },
-            { id:'S41', group:'Stands · pasillo inferior', x:4257, y:4034, w:153, h:145, r:17 },
-            { id:'S42', group:'Stands · pasillo inferior', x:4422, y:4034, w:153, h:146, r:17 },
-            { id:'S43', group:'Stands · pasillo inferior', x:5031, y:4034, w:153, h:146, r:17 },
-            { id:'S44', group:'Stands · pasillo inferior', x:5196, y:4034, w:153, h:146, r:17 },
-            { id:'S45', group:'Stands · pasillo inferior', x:5361, y:4034, w:153, h:145, r:17 }
+            { id:'ST-1', group:'Stands', x:1491, y:4034, w:154, h:146, r:17 },
+            { id:'ST-2', group:'Stands', x:1656, y:4034, w:154, h:146, r:17 },
+            { id:'ST-3', group:'Stands', x:1821, y:4034, w:154, h:146, r:17 },
+            { id:'ST-4', group:'Stands', x:1986, y:4034, w:154, h:146, r:17 },
+            { id:'ST-5', group:'Stands', x:2151, y:4034, w:154, h:146, r:17 },
+            { id:'ST-6', group:'Stands', x:2316, y:4034, w:154, h:145, r:17 },
+            { id:'ST-7', group:'Stands', x:2891, y:4034, w:153, h:146, r:17 },
+            { id:'ST-8', group:'Stands', x:3056, y:4034, w:153, h:146, r:17 },
+            { id:'ST-9', group:'Stands', x:3221, y:4034, w:153, h:146, r:17 },
+            { id:'ST-10', group:'Stands', x:3386, y:4034, w:153, h:145, r:17 },
+            { id:'ST-11', group:'Stands', x:3551, y:4034, w:153, h:145, r:17 },
+            { id:'ST-12', group:'Stands', x:3716, y:4034, w:153, h:146, r:17 },
+            { id:'ST-13', group:'Stands', x:4092, y:4034, w:153, h:145, r:17 },
+            { id:'ST-14', group:'Stands', x:4257, y:4034, w:153, h:145, r:17 },
+            { id:'ST-15', group:'Stands', x:4422, y:4034, w:153, h:146, r:17 },
+            { id:'ST-16', group:'Stands', x:5031, y:4034, w:153, h:146, r:17 },
+            { id:'ST-17', group:'Stands', x:5196, y:4034, w:153, h:146, r:17 },
+            { id:'ST-18', group:'Stands', x:5361, y:4034, w:153, h:145, r:17 }
         ]
     },
 
@@ -275,7 +286,66 @@ window.ICONS_CONFIG = {
     };
 
     /* "DIECAST-A-1" -> { cat, catLabel, zone, num } */
+    /* ---- STANDS VENDIBLES ---------------------------------------- */
+    C.isSaleStand = function (s) {
+        const p = (C.stands && C.stands.sale && C.stands.sale.prefix) || 'ST-';
+        return !!s && String(s.id || s).indexOf(p) === 0;
+    };
+    /* id de la hoja -> id del mapa. «H2-ST-3» -> «ST-3» solo en el Pabellón 2;
+       las filas de stands del otro pabellón (o sin prefijo) se ignoran. Las mesas pasan tal cual. */
+    C.fromSheet = function (id) {
+        id = String(id || '').trim();
+        const sale = (C.stands && C.stands.sale) || {};
+        if (/^H\d+-ST-/i.test(id)) {
+            const pre = (sale.sheetPrefix || '').toUpperCase();
+            return id.toUpperCase().indexOf(pre) === 0 ? id.slice(pre.length).toUpperCase() : null;
+        }
+        if (/^ST-/i.test(id)) return null;
+        return id;
+    };
+    C.standTipHtml = function (m) {
+        const sold = m.classList.contains('sold');
+        const sale = (C.stands && C.stands.sale) || {};
+        const p = C.priceFor('stand', 1);
+        const seller = m.dataset.seller || '';
+        const hallN = (String(C.hallName).match(/\d+/) || [''])[0];
+        return `
+        <div class="t-head">
+            <div class="t-id">${m.dataset.info}</div>
+            <span class="t-pill">${sold ? C.soldLabel : C.types.stand.label}</span>
+        </div>
+        <div class="t-meta">
+            <div class="t-cell"><span class="t-k">Hall</span><span class="t-v">${hallN}</span></div>
+            <div class="t-cell"><span class="t-k">Zone</span><span class="t-v">Stands</span></div>
+            <div class="t-cell"><span class="t-k">Size</span><span class="t-v">${sale.size || '—'}</span></div>
+        </div>
+        ${sale.note ? `<div class="t-corner">${sale.note}</div>` : ''}
+        ${seller ? `<div class="t-seller">Exhibitor · <b>${seller}</b></div>` : ''}
+        <div class="t-foot">
+            ${sold ? `<span class="t-sold">${C.soldLabel}</span>`
+                   : `<span class="t-new${p.none ? ' t-ask' : ''}">${p.base}</span>`}
+        </div>`;
+    };
+    /* crea los stands vendibles en la capa de mesas; devuelve los elementos */
+    C.buildSaleStands = function (layer) {
+        return ((C.stands && C.stands.list) || []).filter(C.isSaleStand).map(function (s) {
+            const b = C.standBox(s);
+            const m = document.createElement('div');
+            m.className = 'mesa stand';
+            m.dataset.info = s.id;
+            m.dataset.type = 'stand';
+            m.style.left = b.l.toFixed(4) + '%'; m.style.top = b.t.toFixed(4) + '%';
+            m.style.width = b.w.toFixed(4) + '%'; m.style.height = b.h.toFixed(4) + '%';
+            m.style.borderRadius = C.radiusCss(b.w, b.h, s.r || 17);
+            layer.appendChild(m);
+            return m;
+        });
+    };
+
     C.parseId = function (id) {
+        if (/^ST-\d+$/i.test(String(id || ''))) {
+            return { cat: 'ST', catLabel: 'Stands', zone: 'ST-', num: String(id).split('-')[1] };
+        }
         const parts = String(id || '').split('-');
         const catKey = (parts[0] || '').toUpperCase();
         const found = C.categories.find(c => c.key === catKey);
@@ -299,6 +369,7 @@ window.ICONS_CONFIG = {
        units = nº de mesas (las esquinas van de dos en dos) */
     C.priceFor = function (type, units) {
         const t = C.types[type] || C.types.collector;
+        if (t.price == null) return { base: 'Price on request', early: null, none: true };
         const n = units > 0 ? units : 1;
         const total = t.price * n;
         const base = C.euro(total);
